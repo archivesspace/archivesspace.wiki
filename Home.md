@@ -3,8 +3,8 @@
 [![Build Status](http://54.187.182.145:8080/buildStatus/icon?job=ArchivesSpace)](http://54.187.182.145:8080/job/ArchivesSpace/)[![Code Climate](https://codeclimate.com/github/archivesspace/archivesspace.png)](https://codeclimate.com/github/archivesspace/archivesspace)
 
 * **[Releases](https://github.com/archivesspace/archivesspace/releases)** - Download the latest release (see below for old downloads page)
-* **[Confluence](http://wiki.archivesspace.org)** - ArchivesSpace Wiki: more information for developers, contributors, users, and administrators.
-* **[Technical Documentation](http://archivesspace.github.io/archivesspace/)** Technical Documentation
+* **[ArchivesSpace Wiki](http://wiki.archivesspace.org)** - Information for users, archivists, and administrators.
+* **[Technical Documentation](http://archivesspace.github.io/archivesspace/)** - Information for developers and system administrators.  
 
 ## User support resources
 * Email lists
