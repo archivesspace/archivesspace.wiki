@@ -1,1 +1,0 @@
-See http://archivesspace.github.io/archivesspace/doc/file.API.html
